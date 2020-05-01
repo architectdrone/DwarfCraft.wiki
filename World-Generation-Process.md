@@ -10,7 +10,7 @@ We fill the area that we want to place caves with with stone. If the size parame
 
 # 3. "Oreification"
 
-We place ore veins throughout our new stone cube. [The process](ores) has the effect of making ores more common the lower they are, to differing degrees
+We place ore veins throughout our new stone cube. [The process](Ore) has the effect of making ores more common the lower they are, to differing degrees
 
 # 4. "Cavification"
 
