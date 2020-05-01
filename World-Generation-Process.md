@@ -18,5 +18,5 @@ We make caves throughout the stone cube. [The cave creation process is pretty si
 
 # 5. Cave Decoration
 
-This is the real meat and potatoes of the world generation. We check every edge, and run a few checks to see if we need to make any alterations.
+This is the real meat and potatoes of the world generation. We check every edge, [and run a few checks to see if we need to make any alterations.](https://github.com/architectdrone/DwarfCraft/wiki/Cave-Decoration)
 
