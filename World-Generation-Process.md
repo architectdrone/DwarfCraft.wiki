@@ -14,7 +14,7 @@ We place ore veins throughout our new stone cube. [The process](Ore) has the eff
 
 # 4. "Cavification"
 
-We make caves throughout the stone cube. The cave creation process is pretty simple.
+We make caves throughout the stone cube. [The cave creation process is pretty simple.](Caves)
 
 # 5. Cave Decoration
 
