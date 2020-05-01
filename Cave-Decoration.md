@@ -1,4 +1,4 @@
-Cave decoration is how interesting structures/features are placed in the world. These are placed according to the results of the [edge detection](edges) algorithm. Some structures/features are:
+Cave decoration is how interesting structures/features are placed in the world. These are placed according to the results of the [edge detection](https://github.com/architectdrone/DwarfCraft/wiki/Edge-Detection) algorithm. Some structures/features are:
 
 * Glowstone Stalactites
 * Lava Pools
